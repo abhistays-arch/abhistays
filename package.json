@@ -1,0 +1,20 @@
+{
+  "name": "abhi-stays-partner-dashboard",
+  "version": "0.8.0",
+  "private": true,
+  "description": "ABHI STAYS customer hotel discovery, partner portal and admin approval starter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "set-admin-password": "node set-password.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0"
+  }
+}
